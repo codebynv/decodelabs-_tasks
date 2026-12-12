@@ -326,3 +326,7 @@ B.Sc. Information Technology student focused on **AI/ML, software development, f
   <strong>DecodeLabs AI Internship</strong><br>
   From fundamentals to working AI systems.
 </p>
+
+## Project evaluation checklist
+
+For each internship project, review input validation, expected output, and failure handling separately. Keep preprocessing steps reproducible, use a held-out evaluation path where a model is involved, and report the metric that matches the task instead of relying on accuracy alone. For OCR and computer-vision work, inspect representative difficult images as well as successful examples. Update test counts only after running the test suite.
