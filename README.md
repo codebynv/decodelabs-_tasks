@@ -330,3 +330,13 @@ B.Sc. Information Technology student focused on **AI/ML, software development, f
 ## Project evaluation checklist
 
 For each internship project, review input validation, expected output, and failure handling separately. Keep preprocessing steps reproducible, use a held-out evaluation path where a model is involved, and report the metric that matches the task instead of relying on accuracy alone. For OCR and computer-vision work, inspect representative difficult images as well as successful examples. Update test counts only after running the test suite.
+
+## Model evaluation and reproducibility notes
+
+For machine-learning tasks, make the evaluation process reviewable:
+
+- Separate training, validation, and test data before fitting preprocessing steps.
+- Fit scalers, encoders, and feature selection only on the training split.
+- Choose metrics based on the task and class balance; include precision, recall, or F1 when accuracy alone is misleading.
+- Record the random seed and key configuration used for a run.
+- Compare against a simple baseline before describing a more complex model as an improvement.
