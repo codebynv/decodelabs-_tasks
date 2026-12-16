@@ -340,3 +340,7 @@ For machine-learning tasks, make the evaluation process reviewable:
 - Choose metrics based on the task and class balance; include precision, recall, or F1 when accuracy alone is misleading.
 - Record the random seed and key configuration used for a run.
 - Compare against a simple baseline before describing a more complex model as an improvement.
+
+## Task completion evidence
+
+For each submitted task, keep the requirement, implementation or analysis location, and verification evidence together. Record any assumptions or incomplete items explicitly so a reviewer can distinguish finished work from planned work.
