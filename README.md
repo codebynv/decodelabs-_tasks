@@ -344,3 +344,14 @@ For machine-learning tasks, make the evaluation process reviewable:
 ## Task completion evidence
 
 For each submitted task, keep the requirement, implementation or analysis location, and verification evidence together. Record any assumptions or incomplete items explicitly so a reviewer can distinguish finished work from planned work.
+
+## OCR review and correction workflow
+
+Treat OCR output as a draft that needs validation:
+
+- Preserve the original image or document reference alongside extracted text.
+- Review confidence or uncertainty at the field level when available.
+- Check important fields such as dates, identifiers, and amounts against the source image.
+- Keep corrected values distinguishable from raw OCR output.
+- Handle rotated, low-resolution, and partially obscured inputs as separate test cases.
+- Report extraction failures clearly instead of returning plausible-looking incomplete text.
