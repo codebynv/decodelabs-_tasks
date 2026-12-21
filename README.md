@@ -355,3 +355,14 @@ Treat OCR output as a draft that needs validation:
 - Keep corrected values distinguishable from raw OCR output.
 - Handle rotated, low-resolution, and partially obscured inputs as separate test cases.
 - Report extraction failures clearly instead of returning plausible-looking incomplete text.
+
+## Recommendation output review
+
+Review recommendation results for relevance and explainability:
+
+- Confirm that each recommendation is based on the intended input fields.
+- Check behavior when the user or item has very little historical data.
+- Identify duplicate or near-duplicate recommendations in the output list.
+- Provide a short explanation of the signals behind a recommendation when available.
+- Keep training and evaluation data separate when measuring recommendation quality.
+- Record known limitations so a ranked result is not presented as a guarantee.
