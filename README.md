@@ -366,3 +366,8 @@ Review recommendation results for relevance and explainability:
 - Provide a short explanation of the signals behind a recommendation when available.
 - Keep training and evaluation data separate when measuring recommendation quality.
 - Record known limitations so a ranked result is not presented as a guarantee.
+
+
+## OCR Field Normalization
+
+Normalize extracted text fields with field-specific rules rather than applying one global cleanup step. Standardize whitespace and expected formats, validate dates and numeric values, and retain the original OCR text for review. Flag low-confidence or invalid fields for human verification instead of silently coercing them.
